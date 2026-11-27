@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#401d24" />
+    <meta name="description" content="Cori tra i binari de Roma Termini, scendi sotto nella Metro A e B, schiva li ostacoli e arraffa più supplì che poi." />
+    <title>Termini Run — Scappa daii Zingheri</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23401d24'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-size='42' fill='%23ffc857'%3ET%3C/text%3E%3C/svg%3E" />
+    <script type="module" crossorigin src="./assets/index-fGEe1zWU.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-ClIYE71B.css">
+  </head>
+  <body>
+    <main id="game" aria-label="Termini Run, gioco di corsa infinita">
+      <div id="scene" aria-hidden="true"></div>
+      <div class="vignette" aria-hidden="true"></div>
+
+      <header class="topbar">
+        <div class="mini-brand"><span>ROMA</span> TERMINI <b>RUN</b></div>
+        <div class="hud" aria-label="Punteggio">
+          <div><span>PUNTEGGIO <em id="multiplier" class="mult-badge" hidden>×1</em></span><strong id="score">000000</strong></div>
+          <div><span>SUPPLÌ</span><strong><i class="suppli-dot"></i><span id="suppli">0</span></strong></div>
+          <div class="hud-record"><span>RECORD</span><strong id="record">000000</strong></div>
+        </div>
+      </header>
+
+      <div class="announcement-stack">
+        <div class="announcement">
+          <span class="announcement-badge">ANNUNCI</span>
+          <p id="announcement">Er treno arriva quanno arriva. Tu, intanto, cori. Eddaje!</p>
+        </div>
+        <div class="quick-actions">
+          <button id="pause-toggle" class="quick-button" type="button" aria-label="Metti in pausa" hidden>
+            <span aria-hidden="true">❚❚</span>
+            <span>PAUSA</span>
+            <kbd>P</kbd>
+          </button>
+          <button id="sound-toggle" class="sound-toggle" type="button" aria-pressed="true" aria-label="Disattiva audio">
+            <span class="sound-icon" aria-hidden="true">♪</span>
+            <span id="sound-state">AUDIO ON</span>
+            <kbd>M</kbd>
+          </button>
+        </div>
+        <div id="powerups-hud" class="powerups-hud" aria-label="Potenziamenti attivi"></div>
+      </div>
+
+      <section id="overlay" class="overlay" aria-labelledby="overlay-title">
+        <div class="panel">
+          <p id="overlay-eyebrow" class="eyebrow">NA CORSA PROPRIO ROMANA</p>
+          <h1 id="overlay-title">TERMINI <em>RUN</em></h1>
+          <p id="overlay-tagline" class="tagline">Scappa <strong>daii Zingheri.</strong><br />Nun te ferma’ manco pe’ er caffè.</p>
+          <p id="result" class="result" hidden></p>
+          <p id="overlay-copy" class="overlay-copy">Cori sui binari, scendi sotto a Termini, salta valigie e tornelli e abbozza sotto li trabiccoli. Arraffa supplì, caffè turbo, calamite e biglietti ATAC!</p>
+          <button id="start-button" class="start-button" type="button">CORI, AÒ <span>↵</span></button>
+          <div class="key-guide" aria-label="Comandi">
+            <span><kbd>←</kbd><kbd>→</kbd> BINARIO</span>
+            <span><kbd>↑</kbd> SALTA</span>
+            <span><kbd>↓</kbd> ABBOZZA</span>
+            <span><kbd>P</kbd> PAUSA</span>
+            <span><kbd>M</kbd> AUDIO</span>
+            <span class="touch-hint">O STRISCIA SULLO SCHERMO</span>
+          </div>
+        </div>
+      </section>
+
+      <div id="toast" class="toast" aria-hidden="true"></div>
+      <div class="bottom-line"><span id="zone-label">TERMINI · BINARI</span><span>Servizio regolare: nun ce contà.</span></div>
+
+      <div id="touch-controls" class="touch-controls" role="group" aria-label="Comandi touch">
+        <button type="button" data-action="left" aria-label="Vai a sinistra">←</button>
+        <button type="button" data-action="jump" aria-label="Salta">SALTA <span>↑</span></button>
+        <button type="button" data-action="slide" aria-label="Abbassa la capoccia">ABBOZZA <span>↓</span></button>
+        <button type="button" data-action="right" aria-label="Vai a destra">→</button>
+      </div>
+      <p id="live" class="sr-only" role="status" aria-live="polite">Pronto a giocare.</p>
+      <noscript>Pe’ giocà ce vò JavaScript. Attivalo e riprova.</noscript>
+    </main>
+  </body>
+</html>
